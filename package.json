@@ -1,0 +1,23 @@
+{
+  "name": "playwrightnotes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "test.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saiswaroopnamburu/playwrightNotes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/saiswaroopnamburu/playwrightNotes/issues"
+  },
+  "homepage": "https://github.com/saiswaroopnamburu/playwrightNotes#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.62.0",
+    "@types/node": "^26.1.2"
+  }
+}
